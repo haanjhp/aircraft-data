@@ -1,8 +1,8 @@
 {
-  "version": 1796438556,
-  "updatedAt": "2026-12-05T02:42:36.565782Z",
+  "version": 1796522239,
+  "updatedAt": "2026-12-06T01:57:19.248221Z",
   "csvUrl": "https://raw.githubusercontent.com/haanjhp/aircraft-data/main/reg_type.csv",
-  "sha256": "b5c5f2071191809e54bbe272550faefa7ce09e4d06801fc12640a07cc580a6c2",
+  "sha256": "3d8304b06a81535ea6bf803b63a8beae7bd475108c04703690a78df7142cdcaf",
   "size": 116727,
   "rowCount": 914
 }
